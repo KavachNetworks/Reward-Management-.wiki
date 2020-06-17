@@ -45,4 +45,4 @@ We aim to make the market and businesses more balanced and competent.
 ### Admin
 * They can add a shop to the list
 * They can delete the shop from the list.
-* They can change the algorithm on which the referral system works.
+* They can change the reward currency algorithm at their convenience
